@@ -418,10 +418,11 @@ The `Keyboard` data class represents a keyboard layout definition, serving as th
 
 Valid values for Japanese are "12key" or "qwerty" to specify how the keys should be interpreted.
 
-Valid values for Chinese are "stroke" or "qwerty" to specify which schema should be used.
+Valid values for Chinese are "stroke", "qwerty", or "bopomofo" to specify which schema should be used.
 
-When the imeHint is not qwerty, the key codes are remapped to something else. For example, "1" will type "あ" in 12key Japanese, and "a" will type "き", despite no phonetic relation between these letters. Whereas in Chinese, "h" types "一" in stroke input. You will need to heavily reference these layouts if you want to use a non-qwerty imeHint:
+When the imeHint is not qwerty, the key codes are remapped to something else. For example, "1" will type "あ" in 12key Japanese, and "a" will type "き", despite no phonetic relation between these letters. Whereas in Chinese, "h" types "一" in stroke input, and "1" types "ㄅ" in Bopomofo input. You will need to heavily reference these layouts if you want to use a non-qwerty imeHint:
 * [Chinese stroke](https://github.com/futo-org/futo-keyboard-layouts/blob/main/Chinese/zh_stroke.yaml)
+* [Chinese Bopomofo](https://github.com/futo-org/futo-keyboard-layouts/blob/main/Chinese/zh_bopomofo.yaml)
 * [Japanese 12key](https://github.com/futo-org/futo-keyboard-layouts/blob/main/Japanese/flick.yaml)
 
 ## Row
@@ -672,6 +673,15 @@ The `KeyAttributes` data class represents various attributes for keys in a keybo
 *   **DefaultKeyAttributes Value**: `{ autoXScale: true }`
 *   **Behavior**:
     *   Specifies how to display the key's label and hint.
+
+#### `labelSizeMultiplier`
+
+*   **Description**: Multiplier for the main label size. Useful for scripts whose glyphs look larger or smaller than Latin letters.
+*   **Type**: `Float?`
+*   **DefaultKeyAttributes Value**: `1.0`
+*   **Behavior**:
+    *   `1.0` uses the theme's default label size.
+    *   For example, `0.76` makes the label about 50% of the key height instead of the default 66%.
 
 #### `repeatableEnabled`
 

@@ -1,0 +1,43 @@
+name: "Chinese Bopomofo Symbols (Shifted)"
+numberRowMode: AlwaysDisabled
+autoShift: false
+attributes: {shiftable: false, moreKeyMode: OnlyExplicit}
+rows:
+  - letters:
+      - "~"
+      - "`"
+      - "|"
+      - "•"
+      - "√"
+      - "π"
+      - "÷"
+      - "×"
+      - "*"
+      - "§"
+  - letters:
+      - "£"
+      - "¢"
+      - {type: base, spec: "%", moreKeys: ["‰"]}
+      - "^"
+      - "°"
+      - "="
+      - "{"
+      - "}"
+      - "\\"
+  - letters:
+      - $shift
+      - {type: base, spec: "%", moreKeys: ["‰"]}
+      - "‘"
+      - "’"
+      - "™"
+      - "✓"
+      - "["
+      - "]"
+      - $delete
+  - bottom:
+      - {type: base, spec: "返回|!code/key_switch_alpha_symbol", attributes: {style: Functional}}
+      - "<"
+      - {type: base, spec: "12/34|!code/key_to_number_layout", attributes: {style: Functional}}
+      - $space
+      - ">"
+      - $enter

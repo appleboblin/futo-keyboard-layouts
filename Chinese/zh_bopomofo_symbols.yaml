@@ -1,0 +1,34 @@
+name: "Chinese Bopomofo Symbols"
+numberRowMode: AlwaysDisabled
+autoShift: false
+attributes: {shiftable: false, moreKeyMode: OnlyExplicit}
+rows:
+  - letters: "1 2 3 4 5 6 7 8 9 0"
+  - letters:
+      - "@"
+      - "#"
+      - "$"
+      - "_"
+      - "&"
+      - {type: base, spec: "-", moreKeys: ["–", "—", "·"]}
+      - "+"
+      - "("
+      - ")"
+      - "/"
+  - letters:
+      - $shift
+      - "、"
+      - "“"
+      - "”"
+      - ":"
+      - ";"
+      - "!"
+      - "?"
+      - $delete
+  - bottom:
+      - {type: base, spec: "返回|!code/key_switch_alpha_symbol", attributes: {style: Functional}}
+      - ","
+      - {type: base, spec: "12/34|!code/key_to_number_layout", attributes: {style: Functional}}
+      - $space
+      - "."
+      - $enter

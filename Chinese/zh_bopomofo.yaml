@@ -1,0 +1,70 @@
+name: "Chinese Bopomofo (Zhuyin)"
+description: "Zhuyin input using the standard Da Qian (大千式) keyboard layout, with Gboard-style key hints and long-press alternatives."
+languages: zh
+imeHint: "bopomofo"
+layoutSetOverrides:
+  symbols: zh_bopomofo_symbols
+  symbolsShifted: zh_bopomofo_symbols_shift
+attributes: {moreKeyMode: OnlyExplicit, shiftable: false, labelSizeMultiplier: 0.76}
+autoShift: false
+# The top row contains essential Zhuyin symbols, so it cannot be hidden by the
+# user's number-row preference.
+numberRowMode: AlwaysEnabled
+rows:
+  # The top row is a standard 10-key number row. The digit is only a hint;
+  # the key sends the ASCII key that Rime maps to the Zhuyin symbol.
+  # Long-press alternatives output literal digits/symbols without going through Rime.
+  - numbers:
+      - { type: base, spec: "ㄅ|1", hint: "1", moreKeys: ["1|!code/key_output_text", "!|!code/key_output_text"] }
+      - { type: base, spec: "ㄉ|2", hint: "2", moreKeys: ["2|!code/key_output_text", "@|!code/key_output_text"] }
+      - { type: base, spec: "ˇ|3", hint: "3", moreKeys: ["3|!code/key_output_text", "#|!code/key_output_text"] }
+      - { type: base, spec: "ˋ|4", hint: "4", moreKeys: ["4|!code/key_output_text", "$|!code/key_output_text"] }
+      - { type: base, spec: "ㄓ|5", hint: "5", moreKeys: ["5|!code/key_output_text", "%|!code/key_output_text"] }
+      - { type: base, spec: "ˊ|6", hint: "6", moreKeys: ["6|!code/key_output_text", "^|!code/key_output_text"] }
+      - { type: base, spec: "˙|7", hint: "7", moreKeys: ["7|!code/key_output_text", "&|!code/key_output_text"] }
+      - { type: base, spec: "ㄚ|8", hint: "8", moreKeys: ["8|!code/key_output_text", "*|!code/key_output_text"] }
+      - { type: base, spec: "ㄞ|9", hint: "9", moreKeys: ["9|!code/key_output_text", "(|!code/key_output_text"] }
+      - { type: base, spec: "ㄢ|0", hint: "0", moreKeys: ["0|!code/key_output_text", ")|!code/key_output_text"] }
+    rowHeight: 1.0
+  - letters:
+      - { type: base, spec: "ㄆ|q", hint: "q", moreKeys: ["q|!code/key_output_text", "Q|!code/key_output_text"] }
+      - { type: base, spec: "ㄊ|w", hint: "w", moreKeys: ["w|!code/key_output_text", "W|!code/key_output_text"] }
+      - { type: base, spec: "ㄍ|e", hint: "e", moreKeys: ["e|!code/key_output_text", "E|!code/key_output_text"] }
+      - { type: base, spec: "ㄐ|r", hint: "r", moreKeys: ["r|!code/key_output_text", "R|!code/key_output_text"] }
+      - { type: base, spec: "ㄔ|t", hint: "t", moreKeys: ["t|!code/key_output_text", "T|!code/key_output_text"] }
+      - { type: base, spec: "ㄗ|y", hint: "y", moreKeys: ["y|!code/key_output_text", "Y|!code/key_output_text"] }
+      - { type: base, spec: "ㄧ|u", hint: "u", moreKeys: ["u|!code/key_output_text", "U|!code/key_output_text"] }
+      - { type: base, spec: "ㄛ|i", hint: "i", moreKeys: ["i|!code/key_output_text", "I|!code/key_output_text"] }
+      - { type: base, spec: "ㄟ|o", hint: "o", moreKeys: ["o|!code/key_output_text", "O|!code/key_output_text"] }
+      - { type: base, spec: "ㄣ|p", hint: "p", moreKeys: ["p|!code/key_output_text", "P|!code/key_output_text"] }
+  - letters:
+      - { type: base, spec: "ㄇ|a", hint: "a", moreKeys: ["a|!code/key_output_text", "A|!code/key_output_text"] }
+      - { type: base, spec: "ㄋ|s", hint: "s", moreKeys: ["s|!code/key_output_text", "S|!code/key_output_text"] }
+      - { type: base, spec: "ㄎ|d", hint: "d", moreKeys: ["d|!code/key_output_text", "D|!code/key_output_text"] }
+      - { type: base, spec: "ㄑ|f", hint: "f", moreKeys: ["f|!code/key_output_text", "F|!code/key_output_text"] }
+      - { type: base, spec: "ㄕ|g", hint: "g", moreKeys: ["g|!code/key_output_text", "G|!code/key_output_text"] }
+      - { type: base, spec: "ㄘ|h", hint: "h", moreKeys: ["h|!code/key_output_text", "H|!code/key_output_text"] }
+      - { type: base, spec: "ㄨ|j", hint: "j", moreKeys: ["j|!code/key_output_text", "J|!code/key_output_text"] }
+      - { type: base, spec: "ㄜ|k", hint: "k", moreKeys: ["k|!code/key_output_text", "K|!code/key_output_text"] }
+      - { type: base, spec: "ㄠ|l", hint: "l", moreKeys: ["l|!code/key_output_text", "L|!code/key_output_text"] }
+      - { type: base, spec: "ㄤ|;", hint: ";", moreKeys: [";|!code/key_output_text", ":|!code/key_output_text"] }
+  - letters:
+      - { type: base, spec: "ㄈ|z", hint: "z", moreKeys: ["z|!code/key_output_text", "Z|!code/key_output_text"] }
+      - { type: base, spec: "ㄌ|x", hint: "x", moreKeys: ["x|!code/key_output_text", "X|!code/key_output_text"] }
+      - { type: base, spec: "ㄏ|c", hint: "c", moreKeys: ["c|!code/key_output_text", "C|!code/key_output_text"] }
+      - { type: base, spec: "ㄒ|v", hint: "v", moreKeys: ["v|!code/key_output_text", "V|!code/key_output_text"] }
+      - { type: base, spec: "ㄖ|b", hint: "b", moreKeys: ["b|!code/key_output_text", "B|!code/key_output_text"] }
+      - { type: base, spec: "ㄙ|n", hint: "n", moreKeys: ["n|!code/key_output_text", "N|!code/key_output_text"] }
+      - { type: base, spec: "ㄩ|m", hint: "m", moreKeys: ["m|!code/key_output_text", "M|!code/key_output_text"] }
+      - { type: base, spec: "ㄝ|,", hint: ",", moreKeys: [",|!code/key_output_text", "<|!code/key_output_text"] }
+      - { type: base, spec: "ㄡ|.", hint: ".", moreKeys: [".|!code/key_output_text", ">|!code/key_output_text"] }
+      - { type: base, spec: "ㄥ|/", hint: "/", moreKeys: ["/|!code/key_output_text", "?|!code/key_output_text"] }
+  - bottom:
+      - { type: symbols, attributes: { width: Regular } }
+      - { type: base, spec: "，", hint: ",", moreKeys: [",|!code/key_output_text", "?|!code/key_output_text"] }
+      - { type: base, spec: "!icon/action_emoji|!code/action_emoji", attributes: { width: Regular, style: Functional, showPopup: false } }
+      - $space
+      - { type: base, spec: "ㄦ|-", hint: "-", moreKeys: ["-|!code/key_output_text", "_|!code/key_output_text"] }
+      - { type: delete, attributes: { width: Regular } }
+      - { type: enter, attributes: { width: Regular } }
+    attributes: { labelSizeMultiplier: 0.76 }
